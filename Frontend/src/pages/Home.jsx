@@ -172,7 +172,7 @@ const filteredProducts =
       animation: "scrollLeft 10s linear infinite"
     }}
   >
-    © 2026 MadeForYou🛍️. Crafted with elegance✨. All rights reserved.
+    © 2026 SV Elegance🛍️. Crafted with elegance✨. All rights reserved.
   </div>
 
   <style>
